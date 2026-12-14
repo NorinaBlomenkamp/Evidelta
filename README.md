@@ -60,10 +60,10 @@ Successful tests and individual operational observations do not establish reliab
 I use automated daily status reports delivered through Pushover to monitor system activity. They provide a concise view of data collection, validation, data readiness and whether recalculation is reported as necessary, helping me identify when further investigation may be needed.
 
 <p align="center">
-  <img src="assets/operational-monitoring.png" width="640" alt="Redacted authentic German-language mobile daily report dated 12 December 2026: data collection reported 13/13 successful, data validation successful, data readiness OK, recalculation not required.">
+  <img src="assets/operational-monitoring.png" width="640" alt="Authentic German-language mobile daily report dated 12 December 2026: data collection reported 13/13 successful, data validation successful, data readiness OK, monthly decision unchanged, recalculation not required.">
 </p>
 
-*Actual mobile status notification received on 12 December 2026, shown under the project’s internal working name, MARKETOS PRIVATE. Cropped for readability; one line concerning decision timing and status is redacted. The visible report values are unchanged.*
+*Actual mobile status notification received on 12 December 2026, shown under the project’s internal working name, MARKETOS PRIVATE. Cropped for readability only; the report content is unaltered.*
 
 | Report field | Reported status (English translation) |
 | --- | --- |
@@ -73,6 +73,7 @@ I use automated daily status reports delivered through Pushover to monitor syste
 | Data readiness | OK |
 | Distribution corrections | 2 checked |
 | Price corrections | 1 checked |
+| Monthly decision | 30 November 2026 – unchanged |
 | Recalculation | Not required |
 
 This reporting layer supports ongoing human oversight. It is an operational monitoring aid, not a substitute for technical validation or proof that every reported result is correct.
