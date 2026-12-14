@@ -63,13 +63,16 @@ I use automated daily status reports delivered through Pushover to monitor syste
   <img src="assets/operational-monitoring.png" width="640" alt="Redacted authentic German-language mobile daily report dated 12 December 2026: data collection reported 13/13 successful, data validation successful, data readiness OK, recalculation not required.">
 </p>
 
-*Actual mobile status notification received on 12 December 2026, cropped and redacted to protect the private application and internal project name. The visible report values are unchanged.*
+*Actual mobile status notification received on 12 December 2026, shown under the project’s internal working name, MARKETOS PRIVATE. Cropped for readability; one line concerning decision timing and status is redacted. The visible report values are unchanged.*
 
 | Report field | Reported status (English translation) |
 | --- | --- |
 | Data collection | 13/13 successful |
+| Market price data date | 11 December 2026 |
 | Data validation | Successful |
 | Data readiness | OK |
+| Distribution corrections | 2 checked |
+| Price corrections | 1 checked |
 | Recalculation | Not required |
 
 This reporting layer supports ongoing human oversight. It is an operational monitoring aid, not a substitute for technical validation or proof that every reported result is correct.
